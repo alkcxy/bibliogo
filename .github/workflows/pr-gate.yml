@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 40
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Build e2e stack
         run: docker compose -f docker-compose.e2e.yml build
