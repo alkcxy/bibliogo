@@ -9,7 +9,7 @@ services:
       MONGO_INITDB_ROOT_PASSWORD: bibliogo-e2e-password
 
   chrome:
-    image: selenium/standalone-chrome:3.141.59
+    image: selenium/standalone-chrome:159.0.8154.58
     restart: 'no'
     shm_size: 2g
     ports:
