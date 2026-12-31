@@ -1,4 +1,4 @@
-FROM node:12.20-buster-slim AS node_base
+FROM node:20.15-buster-slim AS node_base
 RUN echo "NODE Version:" && node --version
 RUN echo "NPM Version:" && npm --version
 
