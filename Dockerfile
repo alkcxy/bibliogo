@@ -2,7 +2,7 @@ FROM node:12.20-buster-slim AS node_base
 RUN echo "NODE Version:" && node --version
 RUN echo "NPM Version:" && npm --version
 
-FROM ruby:2.7-slim
+FROM ruby:4.0-slim
 COPY --from=node_base /usr/local/bin/node /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/
 COPY --from=node_base /usr/local/lib/node_modules /usr/local/lib/node_modules
 LABEL Alessio Caradossi <alkcxy@gmail.com>
