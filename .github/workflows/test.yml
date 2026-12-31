@@ -43,7 +43,7 @@ jobs:
 
     steps:
       - name: Remove run-tests label
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             try {
